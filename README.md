@@ -8,6 +8,8 @@
 
 In the simulator you can pick a symbol, change the distance, add lanes, enter a CarPlay maneuver type or a raw code, and play a sample drive.
 
+⭐ **Useful for you? A star helps other VW owners find it.**
+
 ## What is in here
 
 | Path | |
