@@ -36,7 +36,7 @@ All photos and details: [CLUSTER-PICTURES.md](CLUSTER-PICTURES.md). Use it for y
 
 - **Real:** all arrow symbols. They come from a video of a parked VW Touran 5T (2016) with an analogue cluster and a monochrome centre display. Contrast was raised, text and numbers were cut away.
 - **Redrawn to look alike:** road text, numbers, distance bar and lanes. The sample drive is made up.
-- **Not confirmed:** bar and lanes at the same time. I only filmed them separately.
+- **Confirmed later:** bar and lanes at the same time. The cluster draws them cleanly together, seen with 3 and with 6 lanes.
 
 Other clusters may draw fewer symbols or different ones.
 
