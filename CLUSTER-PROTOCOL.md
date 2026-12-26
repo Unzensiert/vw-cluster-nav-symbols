@@ -93,4 +93,4 @@ More rules from the same code:
 
 ## Corrections welcome
 
-If something here is wrong or your cluster behaves differently, please open an issue.
+If something here is wrong or your cluster behaves differently, a pull request is welcome. I do not promise to answer quickly.

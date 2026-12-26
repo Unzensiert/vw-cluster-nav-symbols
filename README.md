@@ -50,7 +50,9 @@ That is a different project: **[mib2-delphi-carplay-cluster](https://github.com/
 
 ## Do you have a different cluster?
 
-Please open an issue with your car, cluster type and photos. Cover road names and number plates first.
+Fork this and add your own symbols and photos. Cover road names and number plates first.
+
+**Not maintained:** I share this as it is. No support, issues are switched off.
 
 ## License
 
