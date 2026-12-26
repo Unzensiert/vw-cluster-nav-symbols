@@ -1,0 +1,382 @@
+[
+{
+"e": 13,
+"d": 64,
+"s": [],
+"n": "left",
+"f": "13-64.png"
+},
+{
+"e": 13,
+"d": 192,
+"s": [],
+"n": "right",
+"f": "13-192.png"
+},
+{
+"e": 13,
+"d": 0,
+"s": [],
+"n": "straight on",
+"f": "13-0.png"
+},
+{
+"e": 13,
+"d": 32,
+"s": [],
+"n": "slight left",
+"f": "13-32.png"
+},
+{
+"e": 13,
+"d": 224,
+"s": [],
+"n": "slight right",
+"f": "13-224.png"
+},
+{
+"e": 13,
+"d": 96,
+"s": [],
+"n": "sharp left",
+"f": "13-96.png"
+},
+{
+"e": 13,
+"d": 160,
+"s": [],
+"n": "sharp right",
+"f": "13-160.png"
+},
+{
+"e": 13,
+"d": 64,
+"s": [
+192,
+0
+],
+"n": "crossing, left",
+"f": "13-64-n192-n0.png"
+},
+{
+"e": 13,
+"d": 192,
+"s": [
+64,
+0
+],
+"n": "crossing, right",
+"f": "13-192-n64-n0.png"
+},
+{
+"e": 13,
+"d": 224,
+"s": [
+0
+],
+"n": "slight right, road goes on",
+"f": "13-224-n0.png"
+},
+{
+"e": 13,
+"d": 32,
+"s": [
+0
+],
+"n": "slight left, road goes on",
+"f": "13-32-n0.png"
+},
+{
+"e": 21,
+"d": 160,
+"s": [],
+"n": "roundabout, sharp right",
+"f": "21-160.png"
+},
+{
+"e": 21,
+"d": 192,
+"s": [],
+"n": "roundabout, right",
+"f": "21-192.png"
+},
+{
+"e": 21,
+"d": 208,
+"s": [],
+"n": "roundabout",
+"f": "21-208.png"
+},
+{
+"e": 21,
+"d": 224,
+"s": [],
+"n": "roundabout, half right",
+"f": "21-224.png"
+},
+{
+"e": 21,
+"d": 240,
+"s": [],
+"n": "roundabout",
+"f": "21-240.png"
+},
+{
+"e": 21,
+"d": 0,
+"s": [],
+"n": "roundabout, straight on",
+"f": "21-0.png"
+},
+{
+"e": 21,
+"d": 16,
+"s": [],
+"n": "roundabout",
+"f": "21-16.png"
+},
+{
+"e": 21,
+"d": 32,
+"s": [],
+"n": "roundabout, half left",
+"f": "21-32.png"
+},
+{
+"e": 21,
+"d": 48,
+"s": [],
+"n": "roundabout",
+"f": "21-48.png"
+},
+{
+"e": 21,
+"d": 64,
+"s": [],
+"n": "roundabout, left",
+"f": "21-64.png"
+},
+{
+"e": 21,
+"d": 96,
+"s": [],
+"n": "roundabout, sharp left",
+"f": "21-96.png"
+},
+{
+"e": 21,
+"d": 128,
+"s": [],
+"n": "roundabout, back",
+"f": "21-128.png"
+},
+{
+"e": 21,
+"d": 64,
+"s": [
+192,
+0
+],
+"n": "roundabout with exits, left",
+"f": "21-64-n192-n0.png"
+},
+{
+"e": 21,
+"d": 0,
+"s": [
+192,
+64
+],
+"n": "roundabout with exits, straight on",
+"f": "21-0-n192-n64.png"
+},
+{
+"e": 26,
+"d": 192,
+"s": [],
+"n": "leaving a roundabout",
+"f": "26-192.png"
+},
+{
+"e": 15,
+"d": 224,
+"s": [],
+"n": "exit right",
+"f": "15-224.png"
+},
+{
+"e": 15,
+"d": 192,
+"s": [],
+"n": "exit right, wide",
+"f": "15-192.png"
+},
+{
+"e": 16,
+"d": 32,
+"s": [],
+"n": "exit left",
+"f": "16-32.png"
+},
+{
+"e": 16,
+"d": 64,
+"s": [],
+"n": "exit left, wide",
+"f": "16-64.png"
+},
+{
+"e": 19,
+"d": 64,
+"s": [],
+"n": "fork, left",
+"f": "19-64.png"
+},
+{
+"e": 19,
+"d": 192,
+"s": [],
+"n": "fork, right",
+"f": "19-192.png"
+},
+{
+"e": 20,
+"d": 64,
+"s": [],
+"n": "three-way fork, left",
+"f": "20-64.png"
+},
+{
+"e": 20,
+"d": 0,
+"s": [],
+"n": "three-way fork, middle",
+"f": "20-0.png"
+},
+{
+"e": 20,
+"d": 192,
+"s": [],
+"n": "three-way fork, right",
+"f": "20-192.png"
+},
+{
+"e": 12,
+"d": 64,
+"s": [],
+"n": "change lane left",
+"f": "12-64.png"
+},
+{
+"e": 12,
+"d": 192,
+"s": [],
+"n": "change lane right",
+"f": "12-192.png"
+},
+{
+"e": 28,
+"d": 64,
+"s": [],
+"n": "prepare to turn left",
+"f": "28-64.png"
+},
+{
+"e": 28,
+"d": 192,
+"s": [],
+"n": "prepare to turn right",
+"f": "28-192.png"
+},
+{
+"e": 29,
+"d": 0,
+"s": [],
+"n": "prepare for roundabout",
+"f": "29-0.png"
+},
+{
+"e": 31,
+"d": 64,
+"s": [],
+"n": "prepare for U-turn",
+"f": "31-64.png"
+},
+{
+"e": 35,
+"d": 64,
+"s": [],
+"n": "left, then right",
+"f": "35-64.png"
+},
+{
+"e": 35,
+"d": 192,
+"s": [],
+"n": "right, then left",
+"f": "35-192.png"
+},
+{
+"e": 25,
+"d": 64,
+"s": [],
+"n": "U-turn left",
+"f": "25-64.png"
+},
+{
+"e": 25,
+"d": 192,
+"s": [],
+"n": "U-turn right",
+"f": "25-192.png"
+},
+{
+"e": 3,
+"d": 0,
+"s": [],
+"n": "destination",
+"f": "3-0.png"
+},
+{
+"e": 3,
+"d": 64,
+"s": [],
+"n": "destination on the left",
+"f": "3-64.png"
+},
+{
+"e": 3,
+"d": 192,
+"s": [],
+"n": "destination on the right",
+"f": "3-192.png"
+},
+{
+"e": 23,
+"d": 64,
+"s": [],
+"n": "square, left",
+"f": "23-64.png"
+},
+{
+"e": 11,
+"d": 0,
+"s": [],
+"n": "follow the road",
+"f": "11-0.png"
+},
+{
+"e": 2,
+"d": 32,
+"s": [],
+"n": "direction to destination",
+"f": "2-32.png"
+},
+{
+"e": 10,
+"d": 0,
+"s": [],
+"n": "recalculating",
+"f": "10-0.png"
+}
+]
